@@ -18,7 +18,7 @@ About / 私について
 すきなことをして、
 私らしく、のんびりと。»
 
-日々の出来事や制作物をウェブサイトで紹介しています。
+"hamutata.f5.si" (https://hamutata.f5.si/) では、日々の出来事や制作物を紹介しています。
 
 プログラミングやウェブ制作を楽しみながら、
 思いついたアイデアを形にしたり、
@@ -26,7 +26,7 @@ About / 私について
 
 Links / リンク
 
-- 🌐 "Website" (https://hamutata.f5.si/)
+- 🌐 "hamutata.f5.si" (https://hamutata.f5.si/)
 
 ---
 
@@ -54,13 +54,13 @@ About Me
 doing what makes me happy,
 and taking life at my own pace.»
 
-I share moments from my everyday life and things I've created on my website.
+On "hamutata.f5.si" (https://hamutata.f5.si/), I share moments from my everyday life and things I've created.
 
 I enjoy programming and web development, turning little ideas into reality and sharing the results of my experiments along the way.
 
 Links
 
-- 🌐 "Website" (https://hamutata.f5.si/)
+- 🌐 "hamutata.f5.si" (https://hamutata.f5.si/)
 
 ---
 
